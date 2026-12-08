@@ -170,3 +170,13 @@ a{color:inherit}
   .work__more{justify-content:flex-end}
   .policies li:last-child:nth-child(odd){grid-column:1 / -1}
 }
+
+.card{min-width:0;overflow:hidden}
+.card__head{flex-wrap:wrap;row-gap:6px}
+.price{white-space:nowrap}
+.price span{font-size:.55em;font-weight:800;letter-spacing:0;opacity:.92}
+.cards--org .card__head{flex-direction:column;align-items:flex-start;gap:6px}
+.cards--org .price{font-size:clamp(26px,7vw,32px)}
+@media (min-width:640px){
+  .cards--org{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
