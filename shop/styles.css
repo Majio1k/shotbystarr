@@ -1325,3 +1325,105 @@ a { color: inherit; }
   .ba-label--before { left: 12px; }
   .ba-label--after { right: 12px; }
 }
+
+
+/* === ShotByStarr VIP 15% Off Popup & Floating Pill === */
+.vip-pill {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 90, 31, 0.55);
+  background: rgba(15, 15, 19, 0.94);
+  color: #ffffff;
+  font: 700 0.85rem/1 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(10px);
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+.vip-pill:hover {
+  transform: translateY(-2px);
+  border-color: #ff5a1f;
+  background: #17171d;
+}
+.vip-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff5a1f;
+  box-shadow: 0 0 10px #ff5a1f;
+}
+.vip-panel {
+  max-width: 440px;
+}
+.vip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+.vip-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: left;
+}
+.vip-field span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b4b7c4;
+}
+.vip-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #15151b;
+  color: #ffffff;
+  font-size: 0.96rem;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.vip-field input:focus {
+  border-color: #ff5a1f;
+}
+.vip-error {
+  margin: 0;
+  color: #ff6b6b;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.vip-consent {
+  margin: 2px 0 0;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: #8c90a0;
+  text-align: center;
+}
+.vip-code-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px dashed #ff5a1f;
+  background: rgba(255, 90, 31, 0.09);
+}
+.vip-code-box__code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+}
